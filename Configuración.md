@@ -3,7 +3,9 @@
 * Ve a WooCommerce > Ajustes > Pagos > ePayco.
 * Activa el método de pago.
 * Busca tus credenciales [ePayco](https://dashboard.epayco.com/configuration ): ve a Configuración > Personalizaciones > Llaves secretas
-* Ingresa tus credenciales:<details>
+* Ingresa tus credenciales y guarda los cambios
+
+<details>
 
 <summary>Diagrama</summary>
 
@@ -11,6 +13,6 @@
 
 </details>
  
-[Diagrama Instalación App](
+[Diagrama Instalación y Configuración](
 https://sequencediagram.org/index.html#initialData=C4S2BsFMAIEkDsDOwCG4UGMQGf7QJ7QDCA9vAGYgDmArgE6Y54Amk40AsgJfAnMnRW0AAooqAyKPwYJeAOokSpALbLIdDJABQWgA4o6oLPvjBoAQWbKQ8EMgb86eg0ZAmzCpSVXrNzwyDGKKbQCnTMwnSQiIj+ru4i4DRUNgD6kijSJHGBbsFmGVmp5sKwOlqW1rb2KI4AtAB8YRFRMQBccPBUrSjQaNAmbIIwtVV2wAxYuBVWNuMOJHSNnipqGpAd5gBGUdCIkBhTLDAARACiAB7AkEggZNEnWivea5rLiy3RiB0AyiTguVQ0BsyDQjFwwwGSRSeEKMieH0iX0awmhaThJA6ABFohgDFRejAQah0FDkjYtKjyfB0lIZO9wkj2tAAHIkUCUPHApAk8Gwi5gEiIFAzMY1epNRSrXwbCwYUAAN16ujRsLp2WePnWKNVtMyMg6RHxvRkFGo9D5Okqc3Fix11L1WQ6CG60RNUVY8CwaGiAwAX1sAXjEAB6XR0EBK5goWLW6oTWp2hpUmGOg3EMiUWgMaA3Xh0eACAAUkT4NEOTGgIZEdBokC2MYAlKKbQmJSn0eqOgBxGgGaPQU1Zi1HHQdmkYxoY4qlDoANTQIAHGA9N29UEQ0CLJF0WDIaGb05KsHtqYxHQASpB8-ATZmQHRlJbx2mSO8vFrNB0ABIoLYgAEgWUHg+AEIR9HEXM8AwAALA4AGsSBoYAEQ-V5IEaON5kTOgOjZDlAjvM1sz5XMBV4YUtCAA
 )
