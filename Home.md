@@ -13,4 +13,5 @@
 | PHP | >= 8.4 | 7.4 |
 | Wordpress | >= 6.8.1 | 5.0 |
 | WooCommerce | >= 9.8 | 6.2 |
-|✅ Cuenta activa en [ePayco](https://epayco.com/)|
+|✅ Cuenta activa en [ePayco](https://epayco.com/)|Obligatoria|
+|Certificado SSL (HTTPS)|Recomendado|
