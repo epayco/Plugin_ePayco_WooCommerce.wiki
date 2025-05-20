@@ -5,7 +5,7 @@
 * Instala y activa el plugin oficial.
 ### Manual
 ```git
-$ git clone https://github.com/tu-usuario/epayco-woocommerce.git
+$ git clone https://github.com/epayco/Plugin_ePayco_WooCommerce.git
 $ cd epayco-woocommerce
 $ zip -r epayco.zip .
 ```
