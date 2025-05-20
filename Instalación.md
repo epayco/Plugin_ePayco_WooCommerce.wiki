@@ -11,6 +11,16 @@ $ zip -r epayco.zip .
 ```
 * Sube el archivo ZIP desde WordPress > Plugins > Añadir nuevo > Subir plugin.
 
+## Pasos
+
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-1.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-2.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-3.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-4.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-5.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-6.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-7.png" width="400px"/>
+<img src="https://github.com/epayco/Plugin_ePayco_WooCommerce/blob/master/ImgTutorialWooCommerce/tuto-8.png" width="400px"/>
 
 ## **Estructura del Proyecto**
 ````
